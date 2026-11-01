@@ -1,4 +1,4 @@
-# My Publications (Last updated: 2026-10-01)
+# My Publications (Last updated: 2026-11-01)
 
 - **The effect of emotional music on Just-About-Right and speeded-responses to chocolate**
   - *Food Quality and Preference*, 2026-02
