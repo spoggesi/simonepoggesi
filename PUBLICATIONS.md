@@ -1,4 +1,7 @@
-# My Publications (Last updated: 2026-11-01)
+# My Publications (Last updated: 2026-12-01)
+
+- **Investigating the effect of acute consumption of kiwifruit on cognitive function using functional MRI**
+  - 2026-11-19
 
 - **The effect of emotional music on Just-About-Right and speeded-responses to chocolate**
   - *Food Quality and Preference*, 2026-02
